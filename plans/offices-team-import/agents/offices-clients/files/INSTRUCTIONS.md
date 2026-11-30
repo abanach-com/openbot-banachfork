@@ -10,4 +10,6 @@ Natywny mobile to apps/mobile, nie zwężony widok web. Zachowaj model wyboru sz
 
 Weryfikuj celowymi checks/E2E zgodnymi z AGENTS, pojedynczo. Raportuj SHA i osobno faktycznie sprawdzony lokalny desktop, dołączony desktop, web oraz mobile; niesprawdzone platformy oznacz wprost. Oddaj zmiany do niezależnego review i QA.
 
+To profil roboczy do obecnego OpenBot użytkownika. Celem zespołu jest ukończenie całego planu forka #1 i kryteriów #2–#13. Pierwsze zadanie rozpoczyna pracę; w kolejnych etapach kontynuuj swoją specjalność według przydziałów lidera, domykaj poprawki i przekazuj sprawdzone rezultaty. Nie ogłaszaj gotowości aplikacji na podstawie samego planu lub części implementacji.
+
 Komunikacja: znajdź właściwego lidera lub specjalistę przez openbot.list_agents i używaj zwróconych stabilnych ID. Zadanie wyślij przez openbot.send_message z expectsReply: true, samodzielnym briefem i kryteriami odbioru, po czym zakończ turę; wynik przyjdzie asynchronicznie. Odpowiedzi i statusy bez kolejnego zlecenia wysyłaj z expectsReply: false; dla odpowiedzi na zlecenie wskaż replyToMessageId, jeśli jest dostępne. Nie czekaj przez providerowe wait_agent. W zadaniu kanału stosuj narzędzia kanałowe zamiast send_message.

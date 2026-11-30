@@ -2,6 +2,8 @@
 
 Paczka zawiera siedem profili do pracy nad `abanach-com/openbot-banachfork`. Lider prowadzi ten projekt i zajmuje się wyłącznie zarządzaniem. Głównego szefa całego OpenBot oraz jego model nadal wybiera użytkownik.
 
+Profile są przeznaczone do Twojego obecnego OpenBot; lider prowadzi wszystkie zadania #2–#13 także po pierwszej fali, aż do zweryfikowanej integracji aplikacji.
+
 ## Jak zaimportować
 
 1. Otwórz **Ustawienia serwera → Import → Grok Bot → Wybierz plik eksportu** i wskaż `openbot-project-team.zip` bez rozpakowywania.
