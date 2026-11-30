@@ -1245,6 +1245,10 @@ jobs:
         if: ${{ !cancelled() }}
         run: bun run test:versioned-json-stores
 
+      - name: Run the office directory E2E test
+        if: ${{ !cancelled() }}
+        run: bun scripts/office-directory-e2e.ts
+
       - name: Run the ACP instructions once E2E test
         if: ${{ !cancelled() }}
         run: bun run test:acp-instructions-once
@@ -1357,6 +1361,7 @@ jobs:
             .openbot-build/acp-turn-stall-e2e/
             .openbot-build/agent-database-host-start-e2e/
             .openbot-build/versioned-json-stores-e2e/
+            .openbot-build/office-directory-e2e/
             .openbot-build/acp-instructions-once-e2e/
             .openbot-build/acp-audio-input-e2e/
             .openbot-build/antigravity-steer-e2e/
