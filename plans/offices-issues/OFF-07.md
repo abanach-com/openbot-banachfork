@@ -1,5 +1,11 @@
 # [OFF-07][P0] Rzeczywiste sandboxy i dostępy ograniczone do biura oraz zadania
 
+**Zgłoszenie GitHub:** [#8](https://github.com/abanach-com/openbot-banachfork/issues/8)
+
+**Plan nadrzędny:** https://github.com/abanach-com/openbot-banachfork/issues/1
+
+**Status:** zaplanowane do implementacji.
+
 ## Cel
 
 Egzekwować zakres pracy agenta na poziomie wykonania: plików, procesów, narzędzi, przeglądarki i poświadczeń. Specjalista pracuje nad przypisanym obszarem, a do przeglądu cudzej pracy otrzymuje udostępnioną wersję rezultatu. Granice muszą działać niezależnie od instrukcji modelu i aktualnego widoku sidebaru.
@@ -31,7 +37,7 @@ Repozytorium ma implementacje sandboxów providerów oraz ustawienia workspace i
 
 ## Zależności
 
-Wymaga modelu [OFF-01](OFF-01.md) i granicy hosta z [OFF-02](OFF-02.md). Kontrakty ról z [OFF-05](OFF-05.md) są wejściem polityki. Ten etap jest warunkiem autonomicznego wykonywania zadań z [OFF-09](OFF-09.md), a nie późniejszym dodatkiem wizualnym.
+Wymaga modelu [OFF-01](https://github.com/abanach-com/openbot-banachfork/issues/2) i granicy hosta z [OFF-02](https://github.com/abanach-com/openbot-banachfork/issues/3). Kontrakty ról z [OFF-05](https://github.com/abanach-com/openbot-banachfork/issues/6) są wejściem polityki. Ten etap jest warunkiem autonomicznego wykonywania zadań z [OFF-09](https://github.com/abanach-com/openbot-banachfork/issues/10), a nie późniejszym dodatkiem wizualnym.
 
 ## Miejsca integracji
 

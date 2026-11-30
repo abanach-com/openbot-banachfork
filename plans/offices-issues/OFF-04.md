@@ -1,5 +1,11 @@
 # [OFF-04][P0] Wybierany przez użytkownika główny szef i narzędzia zarządzania biurami
 
+**Zgłoszenie GitHub:** [#5](https://github.com/abanach-com/openbot-banachfork/issues/5)
+
+**Plan nadrzędny:** https://github.com/abanach-com/openbot-banachfork/issues/1
+
+**Status:** zaplanowane do implementacji.
+
 ## Cel
 
 Umożliwić użytkownikowi powierzenie zarządzania organizacją OpenBot wybranemu agentowi. Funkcja ma być niezależna od nazwy, dostawcy i modelu: użytkownik sam wybiera szefa oraz jego konto, model i poziom rozumowania. Przyjęcie roli ma prowadzić do odpowiedniego zakresu narzędzi, a nie tylko do zmiany opisu profilu.
@@ -10,7 +16,7 @@ Kod posiada narzędzia profili agentów, katalog modeli i kontrolowany router na
 
 ## Zakres
 
-- Wykorzystać ręczny wybór istniejącego agenta i proces tworzenia profilu dostarczone w [OFF-03](OFF-03.md); ten etap dodaje rzeczywiste narzędzia i granty wskazanego szefa.
+- Wykorzystać ręczny wybór istniejącego agenta i proces tworzenia profilu dostarczone w [OFF-03](https://github.com/abanach-com/openbot-banachfork/issues/4); ten etap dodaje rzeczywiste narzędzia i granty wskazanego szefa.
 - Zapisać wybór i pokazać jego nazwę oraz awatar w stałym miejscu nawigacji.
 - Udostępnić odczyt struktury, tworzenie i zmianę biur, wskazanie lidera, przekazanie celu i kryteriów, odczyt postępu, zatrzymanie oraz archiwizację w dozwolonym zakresie.
 - Udostępnić porządkowanie agentów, folderów, kanałów, wątków, workflow i rutyn przez istniejące usługi zgodnie z nadanym grantem. Zarządzanie aplikacją obejmuje organizację dostępnych funkcji, nie kończy się na katalogu biur.
@@ -36,7 +42,7 @@ Kod posiada narzędzia profili agentów, katalog modeli i kontrolowany router na
 
 ## Zależności
 
-Wymaga [OFF-02](OFF-02.md), ręcznego wyboru z [OFF-03](OFF-03.md) oraz generycznych ról i grantów z [OFF-05](OFF-05.md). Główny szef korzysta z tego wspólnego mechanizmu w szerszym, jawnie nadanym zakresie hosta. Nadzór nad całym zespołem i stop dostarcza [OFF-11](OFF-11.md), a autonomiczną obsługę workflow [OFF-09](OFF-09.md).
+Wymaga [OFF-02](https://github.com/abanach-com/openbot-banachfork/issues/3), ręcznego wyboru z [OFF-03](https://github.com/abanach-com/openbot-banachfork/issues/4) oraz generycznych ról i grantów z [OFF-05](https://github.com/abanach-com/openbot-banachfork/issues/6). Główny szef korzysta z tego wspólnego mechanizmu w szerszym, jawnie nadanym zakresie hosta. Nadzór nad całym zespołem i stop dostarcza [OFF-11](https://github.com/abanach-com/openbot-banachfork/issues/12), a autonomiczną obsługę workflow [OFF-09](https://github.com/abanach-com/openbot-banachfork/issues/10).
 
 ## Miejsca integracji
 

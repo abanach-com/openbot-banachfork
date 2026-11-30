@@ -1,5 +1,11 @@
 # [OFF-08][P1] Komunikacja biura, wątki zadaniowe i wydzielona wiedza projektu
 
+**Zgłoszenie GitHub:** [#9](https://github.com/abanach-com/openbot-banachfork/issues/9)
+
+**Plan nadrzędny:** https://github.com/abanach-com/openbot-banachfork/issues/1
+
+**Status:** zaplanowane do implementacji.
+
 ## Cel
 
 Umożliwić agentom współpracę jak w rzeczywistym zespole: zadawać konkretne pytania, przekazywać wyniki, zgłaszać blokady i prowadzić przeglądy. Rozmowy muszą mieć właściwego odbiorcę oraz związek z biurem, projektem i zadaniem. Wiedza potrzebna do pracy pozostaje dostępna po restarcie i zmianie modelu.
@@ -32,7 +38,7 @@ OpenBot ma skrzynkę wiadomości agentów, kanały, wątki i pamięć. Istnieją
 
 ## Zależności
 
-Wymaga [OFF-02](OFF-02.md) i granic z [OFF-07](OFF-07.md). Role odbiorców określa [OFF-05](OFF-05.md). Stan zadań i przeglądy integrują odpowiednio [OFF-09](OFF-09.md) i [OFF-10](OFF-10.md).
+Wymaga [OFF-02](https://github.com/abanach-com/openbot-banachfork/issues/3) i granic z [OFF-07](https://github.com/abanach-com/openbot-banachfork/issues/8). Role odbiorców określa [OFF-05](https://github.com/abanach-com/openbot-banachfork/issues/6). Stan zadań i przeglądy integrują odpowiednio [OFF-09](https://github.com/abanach-com/openbot-banachfork/issues/10) i [OFF-10](https://github.com/abanach-com/openbot-banachfork/issues/11).
 
 ## Miejsca integracji
 

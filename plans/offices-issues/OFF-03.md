@@ -1,5 +1,11 @@
 # [OFF-03][P0] Ikona głównego szefa, ikony biur i pełny kontekst nawigacji
 
+**Zgłoszenie GitHub:** [#4](https://github.com/abanach-com/openbot-banachfork/issues/4)
+
+**Plan nadrzędny:** https://github.com/abanach-com/openbot-banachfork/issues/1
+
+**Status:** zaplanowane do implementacji.
+
 ## Cel
 
 Wprowadzić układ wskazany przez użytkownika: stałe wejście do rozmowy głównego szefa przy górze lewego pionowego paska oraz osobne ikony biur. Wybór biura ma przełączać listę jego agentów i dostępnych miejsc pracy, a nie tylko zmieniać dekorację paska.
@@ -34,7 +40,7 @@ Istniejący `PageRail` zawiera nawigację aplikacji, a sidebar organizuje agent�
 
 ## Zależności
 
-Wymaga [OFF-01](OFF-01.md) i [OFF-02](OFF-02.md). Ręczny wybór szefa należy do tego etapu UI; [OFF-04](OFF-04.md) dodaje jego uprawnione narzędzia zarządzania. Migrację dotychczasowych zespołów opisuje [OFF-12](OFF-12.md). Filtracja widoku jest funkcją organizacyjną; bezpieczeństwo danych realizuje [OFF-07](OFF-07.md).
+Wymaga [OFF-01](https://github.com/abanach-com/openbot-banachfork/issues/2) i [OFF-02](https://github.com/abanach-com/openbot-banachfork/issues/3). Ręczny wybór szefa należy do tego etapu UI; [OFF-04](https://github.com/abanach-com/openbot-banachfork/issues/5) dodaje jego uprawnione narzędzia zarządzania. Migrację dotychczasowych zespołów opisuje [OFF-12](https://github.com/abanach-com/openbot-banachfork/issues/13). Filtracja widoku jest funkcją organizacyjną; bezpieczeństwo danych realizuje [OFF-07](https://github.com/abanach-com/openbot-banachfork/issues/8).
 
 ## Miejsca integracji
 

@@ -1,5 +1,11 @@
 # [OFF-01][P0] Trwały katalog biur i wybór głównego szefa na hoście
 
+**Zgłoszenie GitHub:** [#2](https://github.com/abanach-com/openbot-banachfork/issues/2)
+
+**Plan nadrzędny:** https://github.com/abanach-com/openbot-banachfork/issues/1
+
+**Status:** implementacja fundamentu przygotowana na gałęzi `feat/offices-foundation`; pozostaje przegląd i włączenie do `main`.
+
 ## Cel
 
 Zapisać podstawową strukturę organizacyjną hosta: wybranego przez użytkownika głównego szefa, biura, ich nazwy, opisy, ikony, liderów i członków. Biuro oznacza przestrzeń zespołu, a stanowisko określa rolę agenta w tej przestrzeni. Żaden model ani nazwa agenta nie mogą być warunkiem działania tej funkcji.
@@ -32,7 +38,7 @@ Na gałęzi roboczej jest moduł `src/backend/offices/` z plikiem `openbot-offic
 
 ## Zależności
 
-Pierwszy etap nie wymaga transportu ani interfejsu. Udostępnienie katalogu aplikacji realizuje [OFF-02](OFF-02.md), a jego widoczność [OFF-03](OFF-03.md). Przenoszenie danych użytkownika i końcowy rollout należą do [OFF-12](OFF-12.md).
+Pierwszy etap nie wymaga transportu ani interfejsu. Udostępnienie katalogu aplikacji realizuje [OFF-02](https://github.com/abanach-com/openbot-banachfork/issues/3), a jego widoczność [OFF-03](https://github.com/abanach-com/openbot-banachfork/issues/4). Przenoszenie danych użytkownika i końcowy rollout należą do [OFF-12](https://github.com/abanach-com/openbot-banachfork/issues/13).
 
 ## Miejsca integracji
 
@@ -45,3 +51,7 @@ Pierwszy etap nie wymaga transportu ani interfejsu. Udostępnienie katalogu apli
 ## Testy i dowody
 
 Istniejący `scripts/office-directory-e2e.ts` uruchamia rzeczywisty store na katalogu tymczasowym. Wynik z 30.11.2026: 22/22 scenariusze poprawne. Raport JSON pod `.openbot-build/` jest dowodem dla odczytu po restarcie, konfliktu rewizji, odmowy błędnych członków, ochrony nowszego pliku i pozostałych przypadków zapisanych w harnessie. Po dalszych zmianach należy uruchamiać ten wąski test ponownie. Nie potrzeba globalnego buildu do oceny tego niewystawionego modułu. Przejście testu nie potwierdza działania transportu, ról ani izolacji.
+
+## Dostarczony kod i weryfikacja
+
+[Commit 9414979](https://github.com/abanach-com/openbot-banachfork/commit/941497953b3e9326aa0d1415874cdbcc7d5db5b5) zawiera store, schematy, operacje domenowe, zapis pliku i [test E2E](https://github.com/abanach-com/openbot-banachfork/blob/feat/offices-foundation/scripts/office-directory-e2e.ts). Test zakończył się wynikiem **22/22**. Lint, kontrola podstaw UI i `typecheck:node` przeszły w obowiązkowym hooku przed commitem. Moduł pozostaje niewystawiony w produkcji; dalsza integracja należy do OFF-02 i OFF-03. Zgłoszenie pozostaje otwarte do włączenia kodu.

@@ -1,5 +1,11 @@
 # [OFF-09][P1] Trwałe workflow i autonomia lidera z prawdziwym pochodzeniem operacji
 
+**Zgłoszenie GitHub:** [#10](https://github.com/abanach-com/openbot-banachfork/issues/10)
+
+**Plan nadrzędny:** https://github.com/abanach-com/openbot-banachfork/issues/1
+
+**Status:** zaplanowane do implementacji.
+
 ## Cel
 
 Lider ma sam budować i wykonywać plan pracy zespołu, zmieniać go po uzyskaniu nowych informacji oraz dodawać potrzebnych specjalistów. Postęp, zależności, wyniki i decyzje muszą przetrwać restart. Autonomia działa w ramach nadanego grantu, z zachowaniem rzeczywistego autora wywołania.
@@ -33,7 +39,7 @@ Kod zawiera workflow, przepływy rutyn, kolejki i narzędzia agentów. Część 
 
 ## Zależności
 
-Wymaga [OFF-04](OFF-04.md), [OFF-05](OFF-05.md), [OFF-06](OFF-06.md), [OFF-07](OFF-07.md) i [OFF-08](OFF-08.md). Odbiór rezultatów opisuje [OFF-10](OFF-10.md), a limity i zatrzymanie [OFF-11](OFF-11.md).
+Wymaga [OFF-05](https://github.com/abanach-com/openbot-banachfork/issues/6), [OFF-06](https://github.com/abanach-com/openbot-banachfork/issues/7), [OFF-07](https://github.com/abanach-com/openbot-banachfork/issues/8) i [OFF-08](https://github.com/abanach-com/openbot-banachfork/issues/9). Silnik workflow i jego granty powstają niezależnie od narzędzi głównego szefa; [OFF-04](https://github.com/abanach-com/openbot-banachfork/issues/5) dołącza je przez późniejszą integrację. Odbiór rezultatów opisuje [OFF-10](https://github.com/abanach-com/openbot-banachfork/issues/11), a limity i zatrzymanie [OFF-11](https://github.com/abanach-com/openbot-banachfork/issues/12).
 
 ## Miejsca integracji
 

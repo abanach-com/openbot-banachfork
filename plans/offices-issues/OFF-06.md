@@ -1,5 +1,11 @@
 # [OFF-06][P0] Katalog kont i modeli oraz dobór konfiguracji do zadania
 
+**Zgłoszenie GitHub:** [#7](https://github.com/abanach-com/openbot-banachfork/issues/7)
+
+**Plan nadrzędny:** https://github.com/abanach-com/openbot-banachfork/issues/1
+
+**Status:** zaplanowane do implementacji.
+
 ## Cel
 
 Lider samodzielnie dobiera dostawcę, dozwolone konto, model i obsługiwany poziom rozumowania wykonawcy. Decyzja ma wynikać z wymagań zadania i rzeczywiście dostępnych zasobów. Użytkownik zachowuje kontrolę nad konfiguracją głównego szefa oraz zasadami korzystania z kont.
@@ -32,7 +38,7 @@ Istniejące `model-tools.ts` opisuje modele, obsługiwane poziomy rozumowania i 
 
 ## Zależności
 
-Wymaga [OFF-02](OFF-02.md) i [OFF-05](OFF-05.md). Izolację konfiguracji wykonania zapewnia [OFF-07](OFF-07.md), a współdzielone rezerwacje i budżety [OFF-11](OFF-11.md). Trwały wybór na etapie workflow jest integrowany w [OFF-09](OFF-09.md).
+Wymaga [OFF-02](https://github.com/abanach-com/openbot-banachfork/issues/3) i [OFF-05](https://github.com/abanach-com/openbot-banachfork/issues/6). Izolację konfiguracji wykonania zapewnia [OFF-07](https://github.com/abanach-com/openbot-banachfork/issues/8), a współdzielone rezerwacje i budżety [OFF-11](https://github.com/abanach-com/openbot-banachfork/issues/12). Trwały wybór na etapie workflow jest integrowany w [OFF-09](https://github.com/abanach-com/openbot-banachfork/issues/10).
 
 ## Miejsca integracji
 

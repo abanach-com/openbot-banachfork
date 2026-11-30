@@ -1,5 +1,11 @@
 # [OFF-11][P0] Limity zespołów, budżety, zatrzymanie drzewa i nadzór nad biurami
 
+**Zgłoszenie GitHub:** [#12](https://github.com/abanach-com/openbot-banachfork/issues/12)
+
+**Plan nadrzędny:** https://github.com/abanach-com/openbot-banachfork/issues/1
+
+**Status:** zaplanowane do implementacji.
+
 ## Cel
 
 Utrzymać autonomiczną pracę zespołów w przyznanych granicach i zapewnić użytkownikowi wiarygodną kontrolę. Główny szef oraz lider widzą postęp, blokady, wymagane decyzje i wykorzystanie zasobów. Użytkownik może zatrzymać jedno biuro wraz z całą jego pracą potomną, zachowując działanie pozostałych.
@@ -33,7 +39,7 @@ Istnieją limity równoległych tur, bramki limitów providera i pule kont. Nie 
 
 ## Zależności
 
-Podstawy wymagają [OFF-01](OFF-01.md) i [OFF-02](OFF-02.md). Integracje dotyczą [OFF-05](OFF-05.md), [OFF-06](OFF-06.md), [OFF-09](OFF-09.md) i [OFF-10](OFF-10.md). Minimalny stop i limity są bramką wydania autonomii, nawet jeżeli pełny panel nadzoru jest jeszcze planowany.
+Podstawy wymagają [OFF-01](https://github.com/abanach-com/openbot-banachfork/issues/2) i [OFF-02](https://github.com/abanach-com/openbot-banachfork/issues/3). Integracje dotyczą [OFF-05](https://github.com/abanach-com/openbot-banachfork/issues/6), [OFF-06](https://github.com/abanach-com/openbot-banachfork/issues/7), [OFF-09](https://github.com/abanach-com/openbot-banachfork/issues/10) i [OFF-10](https://github.com/abanach-com/openbot-banachfork/issues/11). Minimalny stop i limity są bramką wydania autonomii, nawet jeżeli pełny panel nadzoru jest jeszcze planowany.
 
 ## Miejsca integracji
 

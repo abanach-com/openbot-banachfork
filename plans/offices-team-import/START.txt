@@ -1,0 +1,10 @@
+Rozpocznij prowadzenie projektu biur w https://github.com/abanach-com/openbot-banachfork.
+Przeczytaj imported/INSTRUCTIONS.md i imported/FIRST_TASK.md, a następnie epic #1 oraz zadania #2–#13. Dla profili dodanych ręcznie korzystaj z zapisanych instrukcji i pierwszego zadania w plans/offices-team.md.
+
+Znajdź przez openbot.list_agents siedem profili „Biura — …”, sprawdź ich role i rzeczywiste ID; nie twórz duplikatów. Odczytaj konfiguracje i katalog modeli/kont. Potwierdź ustawione modele i wysiłek z tabelą w plans/offices-team.md. Korzystaj tylko z dostępnych i przyznanych kont; brak modelu lub potrzebnego uprawnienia zgłoś konkretnie.
+
+Sam zajmuj się wyłącznie zarządzaniem. Zleć QA ustalenie aktualnego stanu gałęzi feat/offices-foundation, dostępu wykonawców do repozytorium na tym hoście i przygotowanie osobnych worktree. Nie zakładaj żadnej ścieżki z innego komputera. Fundament #2 jest przygotowany; poprzedni wynik 22/22 nie oznacza, że API i UI biur już działają.
+
+Uruchom pierwszą falę: Backend przygotowuje kontrakt i host dla #3; Klienci przygotowują adaptery; UI specyfikację nawigacji #4; Security przegląd #3/#6/#8/#12; QA odbiór #2 i macierz #3/#4; Dokumentacja onboarding. Z implementacją adapterów i UI poczekaj na uzgodniony kontrakt. Wspólne kontrakty należą do Backend. Integrację zlecaj QA po niezależnym review, bez automatycznego scalania do main ani wydawania aplikacji.
+
+Wyślij każdemu samodzielny brief przez openbot.send_message z expectsReply: true i zakończ turę po przydziałach. Raportuj postęp, blokady, dowody i następny krok. Głównego szefa całego OpenBot i jego model wybieram osobiście.

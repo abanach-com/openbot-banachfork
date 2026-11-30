@@ -1,5 +1,11 @@
 # [OFF-12][P0] Migracja istniejących zespołów, rollout i pełne scenariusze E2E
 
+**Zgłoszenie GitHub:** [#13](https://github.com/abanach-com/openbot-banachfork/issues/13)
+
+**Plan nadrzędny:** https://github.com/abanach-com/openbot-banachfork/issues/1
+
+**Status:** zaplanowane do implementacji.
+
 ## Cel
 
 Wprowadzić biura do istniejącego OpenBot z zachowaniem agentów, rozmów, plików, konfiguracji i tożsamości użytkownika. Potwierdzić cały przebieg od wyboru głównego szefa do odebrania pracy zespołu, także po restarcie i na dołączonym serwerze. Dokumentacja oraz status produktu muszą wyraźnie oddzielać wdrożony zakres od planowanych etapów.
@@ -34,7 +40,7 @@ Użytkownik ma już agentów, foldery, kanały i zadania. Nowy store biur jest o
 
 ## Zależności
 
-Plan migracji i fixtures należy przygotować od początku. Końcowy odbiór wymaga [OFF-01](OFF-01.md), [OFF-02](OFF-02.md), [OFF-03](OFF-03.md), [OFF-04](OFF-04.md), [OFF-05](OFF-05.md), [OFF-06](OFF-06.md), [OFF-07](OFF-07.md), [OFF-08](OFF-08.md), [OFF-09](OFF-09.md), [OFF-10](OFF-10.md) i [OFF-11](OFF-11.md).
+Plan migracji i fixtures należy przygotować od początku. Końcowy odbiór wymaga [OFF-01](https://github.com/abanach-com/openbot-banachfork/issues/2), [OFF-02](https://github.com/abanach-com/openbot-banachfork/issues/3), [OFF-03](https://github.com/abanach-com/openbot-banachfork/issues/4), [OFF-04](https://github.com/abanach-com/openbot-banachfork/issues/5), [OFF-05](https://github.com/abanach-com/openbot-banachfork/issues/6), [OFF-06](https://github.com/abanach-com/openbot-banachfork/issues/7), [OFF-07](https://github.com/abanach-com/openbot-banachfork/issues/8), [OFF-08](https://github.com/abanach-com/openbot-banachfork/issues/9), [OFF-09](https://github.com/abanach-com/openbot-banachfork/issues/10), [OFF-10](https://github.com/abanach-com/openbot-banachfork/issues/11) i [OFF-11](https://github.com/abanach-com/openbot-banachfork/issues/12).
 
 ## Miejsca integracji
 

@@ -1,5 +1,11 @@
 # [OFF-05][P0] Liderzy wyłącznie zarządzają i tworzą kompletnych specjalistów
 
+**Zgłoszenie GitHub:** [#6](https://github.com/abanach-com/openbot-banachfork/issues/6)
+
+**Plan nadrzędny:** https://github.com/abanach-com/openbot-banachfork/issues/1
+
+**Status:** zaplanowane do implementacji.
+
 ## Cel
 
 Lider biura ma organizować i nadzorować zespół: rozpisywać zadania, dobierać specjalistów, delegować pracę, organizować przeglądy, rozwiązywać blokady organizacyjne i odbierać rezultaty. Kodowanie, projektowanie, testy, szczegółowa analiza techniczna i integracja pozostają zadaniami wykonawców. Dotyczy to również agenta nazwanego „głównym programistą”, jeżeli pełni funkcję lidera technicznego.
@@ -31,7 +37,7 @@ OpenBot ma tworzenie agentów i edycję profili, ale sama nazwa stanowiska nie t
 
 ## Zależności
 
-Wymaga [OFF-01](OFF-01.md) i [OFF-02](OFF-02.md). Generyczny mechanizm ról, grantów oraz tworzenia specjalistów powstaje niezależnie od narzędzi głównego szefa; [OFF-04](OFF-04.md) później korzysta z niego dla zakresu hosta. Dobór konfiguracji rozwija [OFF-06](OFF-06.md). Uruchamianie autonomicznych specjalistów wymaga gotowych granic z [OFF-07](OFF-07.md) i podstawowych limitów z [OFF-11](OFF-11.md); ich brak nie jest rozwiązywany samym promptem.
+Wymaga [OFF-01](https://github.com/abanach-com/openbot-banachfork/issues/2) i [OFF-02](https://github.com/abanach-com/openbot-banachfork/issues/3). Generyczny mechanizm ról, grantów oraz tworzenia specjalistów powstaje niezależnie od narzędzi głównego szefa; [OFF-04](https://github.com/abanach-com/openbot-banachfork/issues/5) później korzysta z niego dla zakresu hosta. Dobór konfiguracji rozwija [OFF-06](https://github.com/abanach-com/openbot-banachfork/issues/7). Uruchamianie autonomicznych specjalistów wymaga gotowych granic z [OFF-07](https://github.com/abanach-com/openbot-banachfork/issues/8) i podstawowych limitów z [OFF-11](https://github.com/abanach-com/openbot-banachfork/issues/12); ich brak nie jest rozwiązywany samym promptem.
 
 ## Miejsca integracji
 

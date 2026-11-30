@@ -1,12 +1,18 @@
 # [OFF-02][P0] Kontrakty biur, IPC, capability Team API V10 i autoryzacja hosta
 
+**Zgłoszenie GitHub:** [#3](https://github.com/abanach-com/openbot-banachfork/issues/3)
+
+**Plan nadrzędny:** https://github.com/abanach-com/openbot-banachfork/issues/1
+
+**Status:** zaplanowane do implementacji.
+
 ## Cel
 
 Udostępnić katalog biur wszystkim obsługiwanym klientom przez ten sam model operacji domenowych. Host pozostaje właścicielem danych i sprawdza uprawnienia wywołującego. Funkcja ma działać zarówno na lokalnym komputerze, jak i na dołączonym serwerze, bez zmiany znaczenia wydanych protokołów.
 
 ## Stan obecny i planowany
 
-Obecny katalog biur z [OFF-01](OFF-01.md) nie ma publicznego transportu i sam nie autoryzuje aktorów. Repozytorium posiada typowane IPC, walidację zaufanego renderera, opcjonalne capabilities Team API i klientów desktop, web oraz mobile. Planowane jest dodanie odczytu, kontrolowanych mutacji i zdarzenia zmiany katalogu. Nazwa nowej capability zostanie ustalona zgodnie z konwencją repozytorium; jej miejsce w rejestrze ma być oznaczone `V10`.
+Obecny katalog biur z [OFF-01](https://github.com/abanach-com/openbot-banachfork/issues/2) nie ma publicznego transportu i sam nie autoryzuje aktorów. Repozytorium posiada typowane IPC, walidację zaufanego renderera, opcjonalne capabilities Team API i klientów desktop, web oraz mobile. Planowane jest dodanie odczytu, kontrolowanych mutacji i zdarzenia zmiany katalogu. Nazwa nowej capability zostanie ustalona zgodnie z konwencją repozytorium; jej miejsce w rejestrze ma być oznaczone `V10`.
 
 ## Zakres
 
@@ -34,7 +40,7 @@ Obecny katalog biur z [OFF-01](OFF-01.md) nie ma publicznego transportu i sam ni
 
 ## Zależności
 
-Wymaga [OFF-01](OFF-01.md). Dostarcza granicę dla [OFF-03](OFF-03.md) i [OFF-04](OFF-04.md). Delegowane uprawnienia liderów opisuje [OFF-05](OFF-05.md), a końcową zgodność [OFF-12](OFF-12.md).
+Wymaga [OFF-01](https://github.com/abanach-com/openbot-banachfork/issues/2). Dostarcza granicę dla [OFF-03](https://github.com/abanach-com/openbot-banachfork/issues/4) i [OFF-04](https://github.com/abanach-com/openbot-banachfork/issues/5). Delegowane uprawnienia liderów opisuje [OFF-05](https://github.com/abanach-com/openbot-banachfork/issues/6), a końcową zgodność [OFF-12](https://github.com/abanach-com/openbot-banachfork/issues/13).
 
 ## Miejsca integracji
 

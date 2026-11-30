@@ -1,5 +1,7 @@
 # [PLAN] Główny szef, biura i autonomiczne zespoły agentów
 
+**Zgłoszenie GitHub:** [#1](https://github.com/abanach-com/openbot-banachfork/issues/1)
+
 ## Cel i decyzja użytkownika
 
 Rozbudować OpenBot o osobne **biura/siedziby**, zarządzane przez agentów, z własnymi zespołami, projektami, wątkami i przepływami pracy. Użytkownik podaje cel, a uprawnieni kierownicy organizują wykonanie przez specjalistów.
@@ -112,26 +114,35 @@ Wynik dotyczy zakresu OFF-01; pozostałe etapy są planem implementacji.
 
 ## Issues wykonawcze
 
-GitHub odrzucił utworzenie zgłoszenia, ponieważ funkcja Issues jest wyłączona w tym forku.
-Poniższe odnośniki prowadzą do gotowych treści. Po włączeniu Issues zostaną zastąpione
-rzeczywistymi numerami zgłoszeń; identyfikatory OFF nie oznaczają już opublikowanych issues.
+Plan jest podzielony na 12 powiązanych zgłoszeń. Fundament danych ma przygotowaną implementację; pozostałe etapy czekają na realizację.
 
-- [ ] [OFF-01 — Trwała konfiguracja szefa i biur](OFF-01.md).
-- [ ] [OFF-02 — Host API, autoryzacja i obsługa klientów](OFF-02.md).
-- [ ] [OFF-03 — Ikona szefa, ikony biur i nawigacja](OFF-03.md).
-- [ ] [OFF-04 — Narzędzia zarządzania dla głównego szefa](OFF-04.md).
-- [ ] [OFF-05 — Liderzy, granty i tworzenie specjalistów](OFF-05.md).
-- [ ] [OFF-06 — Dobór kont, modeli i poziomów rozumowania](OFF-06.md).
-- [ ] [OFF-07 — Środowiska wykonawcze i granice dostępu](OFF-07.md).
-- [ ] [OFF-08 — Komunikacja, wątki i pamięć projektowa](OFF-08.md).
-- [ ] [OFF-09 — Dynamiczne workflow i trwałe zadania](OFF-09.md).
-- [ ] [OFF-10 — Niezależny review i wersjonowane rezultaty](OFF-10.md).
-- [ ] [OFF-11 — Nadzór, limity, audyt i zatrzymanie](OFF-11.md).
-- [ ] [OFF-12 — Istniejące zespoły, migracja i odbiór wydania](OFF-12.md).
+- [ ] [OFF-01 — Trwała konfiguracja szefa i biur](https://github.com/abanach-com/openbot-banachfork/issues/2).
+- [ ] [OFF-02 — Host API, autoryzacja i obsługa klientów](https://github.com/abanach-com/openbot-banachfork/issues/3).
+- [ ] [OFF-03 — Ikona szefa, ikony biur i nawigacja](https://github.com/abanach-com/openbot-banachfork/issues/4).
+- [ ] [OFF-04 — Narzędzia zarządzania dla głównego szefa](https://github.com/abanach-com/openbot-banachfork/issues/5).
+- [ ] [OFF-05 — Liderzy, granty i tworzenie specjalistów](https://github.com/abanach-com/openbot-banachfork/issues/6).
+- [ ] [OFF-06 — Dobór kont, modeli i poziomów rozumowania](https://github.com/abanach-com/openbot-banachfork/issues/7).
+- [ ] [OFF-07 — Środowiska wykonawcze i granice dostępu](https://github.com/abanach-com/openbot-banachfork/issues/8).
+- [ ] [OFF-08 — Komunikacja, wątki i pamięć projektowa](https://github.com/abanach-com/openbot-banachfork/issues/9).
+- [ ] [OFF-09 — Dynamiczne workflow i trwałe zadania](https://github.com/abanach-com/openbot-banachfork/issues/10).
+- [ ] [OFF-10 — Niezależny review i wersjonowane rezultaty](https://github.com/abanach-com/openbot-banachfork/issues/11).
+- [ ] [OFF-11 — Nadzór, limity, audyt i zatrzymanie](https://github.com/abanach-com/openbot-banachfork/issues/12).
+- [ ] [OFF-12 — Istniejące zespoły, migracja i odbiór wydania](https://github.com/abanach-com/openbot-banachfork/issues/13).
 
-Szczegółowa [kolejność wdrożenia](README.md), [specyfikacja interfejsu](../offices-interface.md)
-i [architektura pierwszego etapu](../../docs/architecture/offices.md) uzupełniają te zadania.
+Szczegółowa [kolejność wdrożenia](https://github.com/abanach-com/openbot-banachfork/blob/feat/offices-foundation/plans/offices-issues/README.md), [specyfikacja interfejsu](https://github.com/abanach-com/openbot-banachfork/blob/feat/offices-foundation/plans/offices-interface.md)
+i [architektura pierwszego etapu](https://github.com/abanach-com/openbot-banachfork/blob/feat/offices-foundation/docs/architecture/offices.md) uzupełniają te zadania.
 
 ## Kryterium ukończenia całego planu
 
 Użytkownik wybiera dowolnego wspieranego głównego szefa. Szef zakłada dwa biura. Lider tworzy potrzebnego specjalistę, wybiera dostępną konfigurację i deleguje pracę. Specjaliści konsultują się i wykonują zadania w swoim zakresie. Inny agent ocenia konkretny rezultat; poprawki przechodzą ponowny odbiór. Postęp pozostaje spójny po restarcie i na obsługiwanych klientach zdalnych. Stop jednego biura zatrzymuje jego pracę bez zatrzymania drugiego. Wszystkie punkty mają weryfikowalne wyniki testów i jawny status.
+
+## Stan pierwszej implementacji
+
+Kod fundamentu jest opublikowany w [commicie 9414979](https://github.com/abanach-com/openbot-banachfork/commit/941497953b3e9326aa0d1415874cdbcc7d5db5b5) na gałęzi `feat/offices-foundation`. Test E2E: 22/22 scenariuszy; lint, kontrola podstaw UI i `typecheck:node` zakończone powodzeniem. Moduł nie jest jeszcze połączony z produkcyjnym UI, IPC, Team API ani autonomicznym wykonaniem. Wszystkie dalsze punkty opisują planowany produkt.
+
+
+## Zespół przygotowany do rozpoczęcia pracy
+
+Gotowe są [siedem profili GPT i instrukcja uruchomienia](https://github.com/abanach-com/openbot-banachfork/blob/feat/offices-foundation/plans/offices-team.md) oraz [źródła paczki importu](https://github.com/abanach-com/openbot-banachfork/tree/feat/offices-foundation/plans/offices-team-import): lider projektu, Backend, UI/UX, Klienci/mobile, Security, QA/integracja i Dokumentacja. Każdy ma pełne instrukcje, rekomendowaną rodzinę modelu/wysiłek, własność zmian i pierwsze zadanie. Użytkownik wybiera dostępne konto i konkretny model przed rozpoczęciem pracy.
+
+Pierwsza fala: odbiór fundamentu [#2](https://github.com/abanach-com/openbot-banachfork/issues/2), kontrakty i host [#3](https://github.com/abanach-com/openbot-banachfork/issues/3) oraz specyfikacja interfejsu [#4](https://github.com/abanach-com/openbot-banachfork/issues/4). Lider projektu tylko zarządza; głównego szefa aplikacji nadal wybiera użytkownik. Paczka profili nie wdraża jeszcze domeny biur, grantów ani sandboxów i nie uruchamia samodzielnie zadań.

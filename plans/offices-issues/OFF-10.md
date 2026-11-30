@@ -1,5 +1,11 @@
 # [OFF-10][P1] Niezależne review wersji rezultatów i kontrolowany odbiór pracy
 
+**Zgłoszenie GitHub:** [#11](https://github.com/abanach-com/openbot-banachfork/issues/11)
+
+**Plan nadrzędny:** https://github.com/abanach-com/openbot-banachfork/issues/1
+
+**Status:** zaplanowane do implementacji.
+
 ## Cel
 
 Zespół ma sprawdzać konkretne wyniki innych agentów przed przyjęciem zadania. Lider organizuje przegląd i ocenia spełnienie wymagań na podstawie raportów, natomiast szczegółowy review, testy, poprawki i integrację wykonują odpowiedni specjaliści. Komunikat „gotowe” nie jest wystarczającym warunkiem zakończenia zadania.
@@ -33,7 +39,7 @@ Obecna aplikacja potrafi przechowywać rozmowy, pliki, zadania kanałów i wynik
 
 ## Zależności
 
-Wymaga ról z [OFF-05](OFF-05.md), izolacji z [OFF-07](OFF-07.md), komunikacji z [OFF-08](OFF-08.md) oraz trwałych zadań z [OFF-09](OFF-09.md). Limity prób i audyt integruje [OFF-11](OFF-11.md).
+Wymaga ról z [OFF-05](https://github.com/abanach-com/openbot-banachfork/issues/6), izolacji z [OFF-07](https://github.com/abanach-com/openbot-banachfork/issues/8), komunikacji z [OFF-08](https://github.com/abanach-com/openbot-banachfork/issues/9) oraz trwałych zadań z [OFF-09](https://github.com/abanach-com/openbot-banachfork/issues/10). Limity prób i audyt integruje [OFF-11](https://github.com/abanach-com/openbot-banachfork/issues/12).
 
 ## Miejsca integracji
 
